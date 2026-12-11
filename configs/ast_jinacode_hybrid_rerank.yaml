@@ -1,0 +1,5 @@
+# Experiment 4b: a code-specific embedding model. Heavier: embed the corpus on
+# a free Colab/Kaggle GPU. Check the model card for license and size first.
+base: ast_hybrid_rerank.yaml
+name: ast_jinacode_hybrid_rerank
+embedding_model: jinaai/jina-embeddings-v2-base-code

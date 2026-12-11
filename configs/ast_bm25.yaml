@@ -1,0 +1,4 @@
+# Experiment 2a: lexical only. Expect BM25 to win on error strings / identifiers.
+base: ast_vector.yaml
+name: ast_bm25
+retrieval: bm25

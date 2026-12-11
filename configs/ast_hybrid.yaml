@@ -1,0 +1,4 @@
+# Experiment 2b: BM25 + vectors fused with reciprocal rank fusion.
+base: ast_vector.yaml
+name: ast_minilm_hybrid
+retrieval: hybrid

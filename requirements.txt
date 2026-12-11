@@ -1,0 +1,16 @@
+# Install torch first if you want CPU-only (smaller):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+requests>=2.31
+python-dotenv>=1.0
+tqdm>=4.66
+pyyaml>=6.0
+numpy>=1.26
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+qdrant-client>=1.10
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27            # FastAPI TestClient (used by the smoke test)
+gradio>=4.0
+wandb>=0.17            # optional: only for --wandb runs

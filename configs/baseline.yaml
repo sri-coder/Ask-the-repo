@@ -1,0 +1,11 @@
+# The naive baseline every other experiment is compared against:
+# fixed-size chunks, small general embedding model, vector search only, no reranker.
+name: baseline_fixed_minilm_vector
+chunking: fixed
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+retrieval: vector
+reranker: null
+use_issue_files: true
+llm:
+  provider: ollama
+  model: qwen2.5:3b        # any model you have pulled with `ollama pull`

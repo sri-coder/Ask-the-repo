@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    volumes:
+      - ./data:/app/data
+    environment:
+      ATR_CONFIG: configs/ast_hybrid_rerank.yaml
+      # Reach Ollama running on your host machine:
+      OLLAMA_HOST: http://host.docker.internal:11434
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      # Uncomment to use the Qdrant server below instead of FAISS
+      # (also set `vector_store: qdrant` in the config):
+      # QDRANT_URL: http://qdrant:6333
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # needed on Linux
+    depends_on: [qdrant]
+
+  qdrant:
+    image: qdrant/qdrant
+    ports: ["6333:6333"]
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  qdrant_data:

@@ -1,0 +1,4 @@
+# Experiment 4a: swap the embedding model (general, stronger than MiniLM).
+base: ast_hybrid_rerank.yaml
+name: ast_bge_hybrid_rerank
+embedding_model: BAAI/bge-small-en-v1.5

@@ -1,0 +1,4 @@
+# Experiment 1: change ONLY the chunking (fixed -> ast).
+base: baseline.yaml
+name: ast_minilm_vector
+chunking: ast

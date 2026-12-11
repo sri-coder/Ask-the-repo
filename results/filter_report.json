@@ -1,0 +1,23 @@
+{
+  "raw_issue_pr_pairs": 1184,
+  "unique_issues": 1163,
+  "kept": 731,
+  "dropped": {
+    "no_source_files_changed": 253,
+    "automated_ci_issue": 125,
+    "over_5_source_files": 32,
+    "pr_touches_over_30_files": 21,
+    "issue_text_too_short": 1
+  },
+  "split_sizes": {
+    "dev": 511,
+    "test": 220
+  },
+  "gold_files_per_question": {
+    "1": 557,
+    "2": 108,
+    "3": 41,
+    "4": 12,
+    "5": 13
+  }
+}

@@ -1,0 +1,4 @@
+# Experiment 3: add a cross-encoder reranker on the top candidates.
+base: ast_hybrid.yaml
+name: ast_minilm_hybrid_rerank
+reranker: cross-encoder/ms-marco-MiniLM-L-6-v2

@@ -1,0 +1,7130 @@
+{
+  "config": {
+    "name": "baseline_fixed_minilm_vector",
+    "chunking": "fixed",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "vector_store": "faiss",
+    "retrieval": "vector",
+    "reranker": null,
+    "retrieve_chunks": 50,
+    "rerank_candidates": 30,
+    "rrf_k": 60,
+    "query_max_chars": 1500,
+    "src_prefix": "sklearn/",
+    "use_issue_files": true,
+    "context_chunks": 6,
+    "llm": {
+      "provider": "ollama",
+      "model": "qwen2.5:3b"
+    },
+    "judge": null
+  },
+  "split": "test",
+  "n": 220,
+  "metrics": {
+    "mrr": 0.6275,
+    "recall@1": 0.474,
+    "hit@1": 0.5227,
+    "recall@3": 0.6408,
+    "hit@3": 0.7136,
+    "recall@5": 0.6796,
+    "hit@5": 0.7409,
+    "recall@10": 0.761,
+    "hit@10": 0.8227,
+    "ms_per_query": 174.4547
+  },
+  "per_question": [
+    {
+      "id": "issue-30056",
+      "gold": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/svm/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/class_weight.py"
+      ],
+      "retrieved_files": [
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/utils/class_weight.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 0.25,
+        "5": 0.25,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 269.1251000214834
+    },
+    {
+      "id": "issue-30058",
+      "gold": [
+        "sklearn/model_selection/_validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/deprecation.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/manifold/_locally_linear.py",
+        "sklearn/manifold/_spectral_embedding.py",
+        "sklearn/mixture/_bayesian_mixture.py",
+        "sklearn/random_projection.py",
+        "sklearn/semi_supervised/_label_propagation.py",
+        "sklearn/svm/_classes.py"
+      ],
+      "rr": 0.041666666666666664,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 104.367199994158
+    },
+    {
+      "id": "issue-30079",
+      "gold": [
+        "sklearn/metrics/_ranking.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_ranking.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 178.02699998719618
+    },
+    {
+      "id": "issue-30099",
+      "gold": [
+        "sklearn/linear_model/_least_angle.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/datasets/_svmlight_format_io.py",
+        "sklearn/linear_model/_omp.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/decomposition/_sparse_pca.py",
+        "sklearn/neighbors/_nca.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 185.50699998741038
+    },
+    {
+      "id": "issue-30106",
+      "gold": [
+        "sklearn/metrics/_regression.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_regression.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/ensemble/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 222.72190000512637
+    },
+    {
+      "id": "issue-30129",
+      "gold": [
+        "sklearn/cluster/_optics.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/cluster/_optics.py",
+        "sklearn/base.py",
+        "sklearn/cluster/_agglomerative.py",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "rr": 0.2,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 118.88460000045598
+    },
+    {
+      "id": "issue-30131",
+      "gold": [
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/linear_model/_base.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/svm/_base.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/utils/sparsefuncs.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_quantile.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 206.34569998946972
+    },
+    {
+      "id": "issue-30166",
+      "gold": [
+        "sklearn/linear_model/_ransac.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ransac.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 196.8842000060249
+    },
+    {
+      "id": "issue-30197",
+      "gold": [
+        "sklearn/pipeline.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/utils/_repr_html/base.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_testing.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 198.28109999070875
+    },
+    {
+      "id": "issue-30228",
+      "gold": [
+        "sklearn/random_projection.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/utils/_repr_html/base.py",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/validation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 111.62810001405887
+    },
+    {
+      "id": "issue-30237",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_search.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/pipeline.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_testing.py"
+      ],
+      "rr": 0.14285714285714285,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 200.60959999682382
+    },
+    {
+      "id": "issue-30238",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/utils/validation.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/random_projection.py",
+        "sklearn/base.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/_response.py",
+        "sklearn/model_selection/_split.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 188.5337999847252
+    },
+    {
+      "id": "issue-30257",
+      "gold": [
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/base.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/compose/_target.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/pipeline.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 195.59750001644716
+    },
+    {
+      "id": "issue-30271",
+      "gold": [
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/inspection/_plot/partial_dependence.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/ensemble/_hist_gradient_boosting/predictor.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_response.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/neighbors/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 210.1641000190284
+    },
+    {
+      "id": "issue-30298",
+      "gold": [
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/feature_selection/_rfe.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 170.0151000113692
+    },
+    {
+      "id": "issue-30324",
+      "gold": [
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/feature_selection/_variance_threshold.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/pipeline.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "rr": 0.03571428571428571,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 368.3908999955747
+    },
+    {
+      "id": "issue-30357",
+      "gold": [
+        "sklearn/utils/_repr_html/estimator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/pipeline.py",
+        "sklearn/calibration.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/utils/_plotting.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py"
+      ],
+      "rr": 0.07692307692307693,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 226.7295999918133
+    },
+    {
+      "id": "issue-30364",
+      "gold": [
+        "sklearn/pipeline.py"
+      ],
+      "retrieved_files": [
+        "sklearn/pipeline.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/compose/__init__.py",
+        "sklearn/base.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/impute/_base.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/preprocessing/_discretization.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 128.53800001903437
+    },
+    {
+      "id": "issue-30389",
+      "gold": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "retrieved_files": [
+        "sklearn/dummy.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/random_projection.py",
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/inspection/_pd_utils.py",
+        "sklearn/utils/validation.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/tree/_splitter.pyx"
+      ],
+      "rr": 0.03571428571428571,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 129.80729999253526
+    },
+    {
+      "id": "issue-30430",
+      "gold": [
+        "sklearn/feature_selection/_univariate_selection.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/ensemble/_hist_gradient_boosting/_binning.pyx",
+        "sklearn/metrics/_pairwise_fast.pyx",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/feature_selection/_mutual_info.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 178.03169999388047
+    },
+    {
+      "id": "issue-30442",
+      "gold": [
+        "sklearn/decomposition/_dict_learning.py"
+      ],
+      "retrieved_files": [
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/random_projection.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/decomposition/_lda.py",
+        "sklearn/feature_extraction/_dict_vectorizer.py",
+        "sklearn/decomposition/_truncated_svd.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/decomposition/_sparse_pca.py",
+        "sklearn/decomposition/_base.py",
+        "sklearn/preprocessing/_function_transformer.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 207.780599972466
+    },
+    {
+      "id": "issue-30447",
+      "gold": [
+        "sklearn/model_selection/_validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/_config.py",
+        "sklearn/multiclass.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_ransac.py",
+        "sklearn/calibration.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 211.5050999855157
+    },
+    {
+      "id": "issue-30467",
+      "gold": [
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/covariance/_graph_lasso.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/svm/_base.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 158.92439999151975
+    },
+    {
+      "id": "issue-30479",
+      "gold": [
+        "sklearn/utils/_tags.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_tags.py",
+        "sklearn/base.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_mocking.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/utils/_estimator_html_repr.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 196.56909999321215
+    },
+    {
+      "id": "issue-30492",
+      "gold": [
+        "sklearn/ensemble/_iforest.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 198.77550000092015
+    },
+    {
+      "id": "issue-30527",
+      "gold": [
+        "sklearn/utils/_metadata_requests.py"
+      ],
+      "retrieved_files": [
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/calibration.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "rr": 0.1111111111111111,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 193.72789998305961
+    },
+    {
+      "id": "issue-30554",
+      "gold": [
+        "sklearn/tree/_partitioner.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/conftest.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 224.41009999602102
+    },
+    {
+      "id": "issue-30594",
+      "gold": [
+        "sklearn/model_selection/_split.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_split.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/utils/validation.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/datasets/_arff_parser.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/feature_selection/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 195.6027999985963
+    },
+    {
+      "id": "issue-30622",
+      "gold": [
+        "sklearn/ensemble/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/ensemble/_voting.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 196.45509999827482
+    },
+    {
+      "id": "issue-30625",
+      "gold": [
+        "sklearn/covariance/_robust_covariance.py"
+      ],
+      "retrieved_files": [
+        "sklearn/covariance/_elliptic_envelope.py",
+        "sklearn/covariance/_robust_covariance.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/linear_model/_sgd_fast.pyx",
+        "sklearn/covariance/_shrunk_covariance.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 204.23360000131652
+    },
+    {
+      "id": "issue-30641",
+      "gold": [
+        "sklearn/model_selection/_split.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_split.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/validation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 156.43370000179857
+    },
+    {
+      "id": "issue-30648",
+      "gold": [
+        "sklearn/cluster/_agglomerative.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/manifold/_t_sne.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/_build_utils/openmp_helpers.py",
+        "sklearn/_build_utils/pre_build_helpers.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/impute/_base.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/impute/_knn.py",
+        "sklearn/manifold/_t_sne.py"
+      ],
+      "rr": 0.1,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.3333333333333333
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 155.1745999895502
+    },
+    {
+      "id": "issue-30662",
+      "gold": [
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/ensemble/_hist_gradient_boosting/grower.py",
+        "sklearn/ensemble/_hist_gradient_boosting/splitting.pyx",
+        "sklearn/utils/_openmp_helpers.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/_unique.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+      ],
+      "rr": 0.1,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.2
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 201.4822000055574
+    },
+    {
+      "id": "issue-30689",
+      "gold": [
+        "sklearn/feature_extraction/_hash.py",
+        "sklearn/feature_extraction/text.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_extraction/_hash.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/random_projection.py",
+        "sklearn/base.py",
+        "sklearn/feature_extraction/_dict_vectorizer.py",
+        "sklearn/ensemble/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 121.06030000722967
+    },
+    {
+      "id": "issue-30699",
+      "gold": [
+        "sklearn/datasets/_openml.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_openml.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/datasets/_kddcup99.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_response.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 118.77129998174496
+    },
+    {
+      "id": "issue-30713",
+      "gold": [
+        "sklearn/metrics/_classification.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/__init__.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_response.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 201.06910000322387
+    },
+    {
+      "id": "issue-30750",
+      "gold": [
+        "sklearn/cluster/_kmeans.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/cluster/_bicluster.py",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_k_means_minibatch.pyx",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 188.57269998989068
+    },
+    {
+      "id": "issue-30766",
+      "gold": [
+        "sklearn/_min_dependencies.py"
+      ],
+      "retrieved_files": [
+        "sklearn/_distributor_init.py",
+        "sklearn/datasets/_svmlight_format_io.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/discovery.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/utils/_repr_html/__init__.py"
+      ],
+      "rr": 0.09090909090909091,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 108.32270001992583
+    },
+    {
+      "id": "issue-30770",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/naive_bayes.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 178.11569999321364
+    },
+    {
+      "id": "issue-30774",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/decomposition/_nmf.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/neighbors/_kde.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 119.74300001747906
+    },
+    {
+      "id": "issue-30808",
+      "gold": [
+        "sklearn/ensemble/_bagging.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/base.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/ensemble/_voting.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_selection/_rfe.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 302.5865000090562
+    },
+    {
+      "id": "issue-30817",
+      "gold": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/utils/_metadata_requests.py"
+      ],
+      "retrieved_files": [
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_selection/_rfe.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 0.3333333333333333,
+        "5": 0.3333333333333333,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.36060001514852
+    },
+    {
+      "id": "issue-30818",
+      "gold": [
+        "sklearn/model_selection/_validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_validation.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/calibration.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_scorer.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 192.91069998871535
+    },
+    {
+      "id": "issue-30821",
+      "gold": [
+        "sklearn/ensemble/_forest.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_classes.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/utils/validation.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/impute/_iterative.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/tree/_partitioner.pyx"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.41800001868978
+    },
+    {
+      "id": "issue-30832",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_response.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/multiclass.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/gaussian_process/_gpc.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/_pprint.py"
+      ],
+      "rr": 0.05,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.48039998835884
+    },
+    {
+      "id": "issue-30834",
+      "gold": [
+        "sklearn/tree/_export.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/tree/__init__.py",
+        "sklearn/externals/_lobpcg.py",
+        "sklearn/_build_utils/version.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/__init__.py",
+        "sklearn/tree/_preprocessing.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.9976000082679
+    },
+    {
+      "id": "issue-30868",
+      "gold": [
+        "sklearn/calibration.py"
+      ],
+      "retrieved_files": [
+        "sklearn/calibration.py",
+        "sklearn/impute/_base.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.87020000931807
+    },
+    {
+      "id": "issue-30893",
+      "gold": [
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/covariance/_graph_lasso.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_linear_loss.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 128.97379999049008
+    },
+    {
+      "id": "issue-30905",
+      "gold": [
+        "sklearn/metrics/_regression.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_regression.py",
+        "sklearn/linear_model/_sgd_fast.pyx",
+        "sklearn/tree/_export.py",
+        "sklearn/svm/_base.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/feature_selection/_mutual_info.py",
+        "sklearn/metrics/cluster/_supervised.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/covariance/_elliptic_envelope.py",
+        "sklearn/multioutput.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 155.31349999946542
+    },
+    {
+      "id": "issue-30913",
+      "gold": [
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_k_means_lloyd.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_k_means_lloyd.pyx",
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/_indexing.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 124.5692000084091
+    },
+    {
+      "id": "issue-30936",
+      "gold": [
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/impute/_iterative.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.1037000012584
+    },
+    {
+      "id": "issue-30937",
+      "gold": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py"
+      ],
+      "retrieved_files": [
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/model_selection/_search_successive_halving.py"
+      ],
+      "rr": 0.058823529411764705,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 167.72300002048723
+    },
+    {
+      "id": "issue-30950",
+      "gold": [
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/cluster/_supervised.py",
+        "sklearn/metrics/cluster/_expected_mutual_info_fast.pyx",
+        "sklearn/feature_selection/_mutual_info.py",
+        "sklearn/metrics/cluster/_unsupervised.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_k_means_lloyd.pyx",
+        "sklearn/metrics/__init__.py",
+        "sklearn/metrics/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.9945000137668
+    },
+    {
+      "id": "issue-31007",
+      "gold": [
+        "sklearn/datasets/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/dummy.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/random_projection.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/tree/_export.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/impute/_base.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 121.41600000904873
+    },
+    {
+      "id": "issue-31030",
+      "gold": [
+        "sklearn/cluster/_dbscan.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_dbscan.py",
+        "sklearn/cluster/_optics.py",
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/cluster/__init__.py",
+        "sklearn/cluster/_affinity_propagation.py",
+        "sklearn/manifold/_isomap.py",
+        "sklearn/metrics/_pairwise_distances_reduction/__init__.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/neighbors/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 170.63770000822842
+    },
+    {
+      "id": "issue-31032",
+      "gold": [
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/stats.py",
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/stats.py",
+        "sklearn/dummy.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/linear_model/_quantile.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/fixes.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.2,
+        "3": 0.2,
+        "5": 0.2,
+        "10": 0.4
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 157.04980000737123
+    },
+    {
+      "id": "issue-31042",
+      "gold": [
+        "sklearn/utils/_array_api.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/preprocessing/_csr_polynomial_expansion.pyx",
+        "sklearn/preprocessing/_polynomial.py",
+        "sklearn/conftest.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.5181999958586
+    },
+    {
+      "id": "issue-31051",
+      "gold": [
+        "sklearn/utils/_set_output.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/manifold/_isomap.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/neighbors/_nca.py",
+        "sklearn/pipeline.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.6366999852471
+    },
+    {
+      "id": "issue-31077",
+      "gold": [
+        "sklearn/inspection/_partial_dependence.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_preprocessing.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/datasets/_arff_parser.py",
+        "sklearn/utils/validation.py",
+        "sklearn/inspection/_pd_utils.py",
+        "sklearn/multiclass.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.4652999790851
+    },
+    {
+      "id": "issue-31093",
+      "gold": [
+        "sklearn/linear_model/_bayes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/decomposition/_factor_analysis.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/decomposition/_truncated_svd.py",
+        "sklearn/covariance/_elliptic_envelope.py",
+        "sklearn/covariance/_robust_covariance.py",
+        "sklearn/svm/_base.py",
+        "sklearn/mixture/_bayesian_mixture.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.8482000164222
+    },
+    {
+      "id": "issue-31098",
+      "gold": [
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/_build_utils/openmp_helpers.py",
+        "sklearn/_build_utils/pre_build_helpers.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 168.6125000123866
+    },
+    {
+      "id": "issue-31304",
+      "gold": [
+        "sklearn/inspection/_plot/partial_dependence.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_plot/det_curve.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/tree/_export.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/utils/_plotting.py",
+        "sklearn/model_selection/_plot.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 167.44640000979416
+    },
+    {
+      "id": "issue-31311",
+      "gold": [
+        "sklearn/calibration.py"
+      ],
+      "retrieved_files": [
+        "sklearn/calibration.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/model_selection/__init__.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/_mocking.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 81.05169999180362
+    },
+    {
+      "id": "issue-31318",
+      "gold": [
+        "sklearn/pipeline.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/manifold/_isomap.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/neighbors/_nca.py",
+        "sklearn/_config.py"
+      ],
+      "rr": 0.07692307692307693,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 163.95409998949617
+    },
+    {
+      "id": "issue-31374",
+      "gold": [
+        "sklearn/gaussian_process/_gpr.py"
+      ],
+      "retrieved_files": [
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/gaussian_process/kernels.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/gaussian_process/_gpc.py",
+        "sklearn/covariance/_graph_lasso.py",
+        "sklearn/decomposition/_fastica.py",
+        "sklearn/covariance/_robust_covariance.py",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/metrics/_pairwise_distances_reduction/__init__.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.82219999004155
+    },
+    {
+      "id": "issue-31390",
+      "gold": [
+        "sklearn/datasets/_samples_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_forest.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/_distributor_init.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/decomposition/_incremental_pca.py",
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 167.87220002152026
+    },
+    {
+      "id": "issue-31521",
+      "gold": [
+        "sklearn/datasets/_lfw.py",
+        "sklearn/datasets/_twenty_newsgroups.py",
+        "sklearn/utils/fixes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_openml.py",
+        "sklearn/exceptions.py",
+        "sklearn/datasets/_twenty_newsgroups.py",
+        "sklearn/conftest.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/datasets/_species_distributions.py",
+        "sklearn/utils/validation.py",
+        "sklearn/datasets/_kddcup99.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.3333333333333333,
+        "5": 0.3333333333333333,
+        "10": 0.3333333333333333
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.75689999829046
+    },
+    {
+      "id": "issue-31525",
+      "gold": [
+        "sklearn/base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/metrics/_pairwise_fast.pyx"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 171.65350000141189
+    },
+    {
+      "id": "issue-31533",
+      "gold": [
+        "sklearn/utils/extmath.py"
+      ],
+      "retrieved_files": [
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/utils/_isfinite.pyx",
+        "sklearn/utils/setup.py",
+        "sklearn/utils/validation.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/impute/_base.py",
+        "sklearn/metrics/_ranking.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.77180001372471
+    },
+    {
+      "id": "issue-31536",
+      "gold": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_sag.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_sag.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.3333333333333333,
+        "3": 0.3333333333333333,
+        "5": 0.6666666666666666,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.94480000296608
+    },
+    {
+      "id": "issue-31546",
+      "gold": [
+        "sklearn/inspection/_plot/decision_boundary.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/calibration.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/utils/_plotting.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 317.39999999990687
+    },
+    {
+      "id": "issue-31572",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/optimize.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/utils/_pprint.py",
+        "sklearn/svm/_bounds.py",
+        "sklearn/gaussian_process/_gpr.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.79110000748187
+    },
+    {
+      "id": "issue-31583",
+      "gold": [
+        "sklearn/utils/multiclass.py"
+      ],
+      "retrieved_files": [
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/calibration.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/exceptions.py",
+        "sklearn/discriminant_analysis.py"
+      ],
+      "rr": 0.14285714285714285,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 165.0511999905575
+    },
+    {
+      "id": "issue-31604",
+      "gold": [
+        "sklearn/utils/_indexing.py",
+        "sklearn/utils/fixes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/metrics/_pairwise_fast.pyx",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/tree/_export.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/preprocessing/_data.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 171.25270000542514
+    },
+    {
+      "id": "issue-31672",
+      "gold": [
+        "sklearn/preprocessing/_data.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_data.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/model_selection/__init__.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/_mocking.py",
+        "sklearn/utils/_response.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/isotonic.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 114.98589999973774
+    },
+    {
+      "id": "issue-31700",
+      "gold": [
+        "sklearn/pipeline.py"
+      ],
+      "retrieved_files": [
+        "sklearn/pipeline.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/conftest.py",
+        "sklearn/preprocessing/_function_transformer.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 181.43399999826215
+    },
+    {
+      "id": "issue-31712",
+      "gold": [
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py"
+      ],
+      "rr": 0.09090909090909091,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.44640002050437
+    },
+    {
+      "id": "issue-31717",
+      "gold": [
+        "sklearn/impute/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/impute/_iterative.py",
+        "sklearn/impute/_base.py",
+        "sklearn/impute/_knn.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/preprocessing/_polynomial.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.49650000524707
+    },
+    {
+      "id": "issue-31761",
+      "gold": [
+        "sklearn/metrics/_plot/det_curve.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/utils/_plotting.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/cross_decomposition/_pls.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/decomposition/_fastica.py",
+        "sklearn/ensemble/_bagging.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.25,
+        "3": 0.25,
+        "5": 0.25,
+        "10": 0.25
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 128.3244999940507
+    },
+    {
+      "id": "issue-31781",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/deprecation.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/fixes.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.42020000331104
+    },
+    {
+      "id": "issue-31804",
+      "gold": [
+        "sklearn/utils/_metadata_requests.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/_config.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/externals/_lobpcg.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/deprecation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 169.73540000617504
+    },
+    {
+      "id": "issue-31834",
+      "gold": [
+        "sklearn/datasets/_kddcup99.py",
+        "sklearn/datasets/_lfw.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_openml.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/datasets/_lfw.py",
+        "sklearn/_config.py",
+        "sklearn/datasets/_kddcup99.py",
+        "sklearn/__init__.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/compose/_column_transformer.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.08029998699203
+    },
+    {
+      "id": "issue-31859",
+      "gold": [
+        "sklearn/linear_model/_glm/_newton_solver.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/_pprint.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/optimize.py",
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.23109998949803
+    },
+    {
+      "id": "issue-31872",
+      "gold": [
+        "sklearn/semi_supervised/_label_propagation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/semi_supervised/_label_propagation.py",
+        "sklearn/manifold/_spectral_embedding.py",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/metrics/cluster/_supervised.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/metrics/_classification.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.03730000881478
+    },
+    {
+      "id": "issue-31907",
+      "gold": [
+        "sklearn/cluster/_hdbscan/hdbscan.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/cluster/_hdbscan/_reachability.pyx",
+        "sklearn/metrics/cluster/_unsupervised.py",
+        "sklearn/cluster/_dbscan.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/cluster/_optics.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/cluster/_agglomerative.py",
+        "sklearn/metrics/pairwise.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 169.26739999325946
+    },
+    {
+      "id": "issue-31931",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/_mocking.py",
+        "sklearn/pipeline.py",
+        "sklearn/conftest.py",
+        "sklearn/utils/_test_common/__init__.py",
+        "sklearn/decomposition/_nmf.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/kernel_approximation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.94520001369528
+    },
+    {
+      "id": "issue-31947",
+      "gold": [
+        "sklearn/preprocessing/_data.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/compose/_target.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/manifold/_isomap.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/fixes.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 166.535099997418
+    },
+    {
+      "id": "issue-32036",
+      "gold": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/_config.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/cluster/_agglomerative.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.95940001611598
+    },
+    {
+      "id": "issue-32067",
+      "gold": [
+        "sklearn/utils/_metadata_requests.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/callback/_callback_support.py",
+        "sklearn/callback/_base.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/pipeline.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 155.35689998068847
+    },
+    {
+      "id": "issue-32072",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/utils/_pprint.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/linear_model/_sag.py",
+        "sklearn/calibration.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 195.7092999946326
+    },
+    {
+      "id": "issue-32075",
+      "gold": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/calibration.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/ensemble/_forest.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 215.48620000248775
+    },
+    {
+      "id": "issue-32076",
+      "gold": [
+        "sklearn/model_selection/_split.py",
+        "sklearn/preprocessing/_target_encoder.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/model_selection/_split.py",
+        "sklearn/preprocessing/_target_encoder.py",
+        "sklearn/datasets/_lfw.py",
+        "sklearn/preprocessing/__init__.py",
+        "sklearn/preprocessing/_target_encoder_fast.pyx",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/calibration.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 145.15579998260364
+    },
+    {
+      "id": "issue-32099",
+      "gold": [
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_utils.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/metrics/_classification.py"
+      ],
+      "rr": 0.125,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.3333333333333333
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 192.5150000024587
+    },
+    {
+      "id": "issue-32104",
+      "gold": [
+        "sklearn/pipeline.py",
+        "sklearn/utils/_set_output.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/pipeline.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/compose/_target.py",
+        "sklearn/utils/validation.py",
+        "sklearn/_config.py",
+        "sklearn/base.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 192.7694999903906
+    },
+    {
+      "id": "issue-32145",
+      "gold": [
+        "sklearn/_min_dependencies.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/_build_utils/openmp_helpers.py",
+        "sklearn/_build_utils/pre_build_helpers.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/base.py",
+        "sklearn/model_selection/_validation.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 129.1203000000678
+    },
+    {
+      "id": "issue-32155",
+      "gold": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_testing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/compose/_target.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/_config.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/utils/_dataframe.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 212.94480000506155
+    },
+    {
+      "id": "issue-32175",
+      "gold": [
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_utils.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_classes.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/ensemble/_forest.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 223.6517000128515
+    },
+    {
+      "id": "issue-32225",
+      "gold": [
+        "sklearn/datasets/_california_housing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_california_housing.py",
+        "sklearn/datasets/__init__.py",
+        "sklearn/dummy.py",
+        "sklearn/impute/_base.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/conftest.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 119.15810001664795
+    },
+    {
+      "id": "issue-32272",
+      "gold": [
+        "sklearn/tree/_splitter.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/feature_selection/_variance_threshold.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/utils/_encode.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 190.27580000692979
+    },
+    {
+      "id": "issue-32278",
+      "gold": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/utils/_array_api.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/feature_selection/_mutual_info.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/metrics/_base.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/mixture/_gaussian_mixture.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/kernel_approximation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.3333333333333333,
+        "3": 0.6666666666666666,
+        "5": 0.6666666666666666,
+        "10": 0.6666666666666666
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 379.1708000062499
+    },
+    {
+      "id": "issue-32284",
+      "gold": [
+        "sklearn/tree/_tree.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_classes.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/tree/_export.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/tree/_preprocessing.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/ensemble/_forest.py"
+      ],
+      "rr": 0.14285714285714285,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 263.04520000121556
+    },
+    {
+      "id": "issue-32318",
+      "gold": [
+        "sklearn/preprocessing/_target_encoder.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_target_encoder.py",
+        "sklearn/preprocessing/__init__.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/preprocessing/_target_encoder_fast.pyx",
+        "sklearn/model_selection/_search.py",
+        "sklearn/compose/_target.py",
+        "sklearn/base.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/_label.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 235.90440000407398
+    },
+    {
+      "id": "issue-32459",
+      "gold": [
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/decomposition/_truncated_svd.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/svm/_base.py",
+        "sklearn/decomposition/_kernel_pca.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 200.43420000001788
+    },
+    {
+      "id": "issue-32462",
+      "gold": [
+        "sklearn/neural_network/_multilayer_perceptron.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/neural_network/_stochastic_optimizers.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/model_selection/__init__.py",
+        "sklearn/utils/_mocking.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 203.63420000649057
+    },
+    {
+      "id": "issue-32478",
+      "gold": [
+        "sklearn/model_selection/_split.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_split.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/preprocessing/_target_encoder.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/calibration.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/model_selection/_validation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 193.0452999949921
+    },
+    {
+      "id": "issue-32498",
+      "gold": [
+        "sklearn/cluster/_hdbscan/_tree.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_k_means_lloyd.pyx",
+        "sklearn/linear_model/_sgd_fast.pyx",
+        "sklearn/utils/_openmp_helpers.pyx",
+        "sklearn/neighbors/_quad_tree.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/datasets/_svmlight_format_fast.pyx"
+      ],
+      "rr": 0.047619047619047616,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 207.83899998059496
+    },
+    {
+      "id": "issue-32508",
+      "gold": [
+        "sklearn/utils/_random.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_hdbscan/_tree.pyx",
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_k_means_lloyd.pyx",
+        "sklearn/linear_model/_sgd_fast.pyx",
+        "sklearn/utils/_openmp_helpers.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/_binning.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/_bitset.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/_predictor.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/histogram.pyx"
+      ],
+      "rr": 0.025,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 204.16399999521673
+    },
+    {
+      "id": "issue-32585",
+      "gold": [
+        "sklearn/preprocessing/_data.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_quantile.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/utils/stats.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/kernel_approximation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 194.5603000058327
+    },
+    {
+      "id": "issue-32589",
+      "gold": [
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/tree/_preprocessing.py",
+        "sklearn/ensemble/_hist_gradient_boosting/_binning.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/pipeline.py",
+        "sklearn/datasets/_openml.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 201.9692000176292
+    },
+    {
+      "id": "issue-32650",
+      "gold": [
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/_build_utils/__init__.py",
+        "sklearn/_build_utils/openmp_helpers.py",
+        "sklearn/_build_utils/pre_build_helpers.py",
+        "sklearn/tree/_tree.pyx"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 204.4482000055723
+    },
+    {
+      "id": "issue-32671",
+      "gold": [
+        "sklearn/datasets/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_base.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/datasets/__init__.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/decomposition/_kernel_pca.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/model_selection/_search_successive_halving.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 132.32130001415499
+    },
+    {
+      "id": "issue-32719",
+      "gold": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/metaestimators.py"
+      ],
+      "retrieved_files": [
+        "sklearn/pipeline.py",
+        "sklearn/decomposition/_incremental_pca.py",
+        "sklearn/impute/_base.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/inspection/_partial_dependence.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.3333333333333333,
+        "3": 0.3333333333333333,
+        "5": 0.3333333333333333,
+        "10": 0.6666666666666666
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 201.77859999239445
+    },
+    {
+      "id": "issue-32739",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/manifold/_mds.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/linear_model/_bayes.py"
+      ],
+      "rr": 0.034482758620689655,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 162.34440001426265
+    },
+    {
+      "id": "issue-32748",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/model_selection/_plot.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/utils/_pprint.py",
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/multiclass.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/linear_model/_stochastic_gradient.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 209.23340000445023
+    },
+    {
+      "id": "issue-32767",
+      "gold": [
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/covariance/_graph_lasso.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/decomposition/_dict_learning.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 187.93949999962933
+    },
+    {
+      "id": "issue-32805",
+      "gold": [
+        "sklearn/ensemble/_bagging.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/utils/validation.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_weight_boosting.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 181.0072000080254
+    },
+    {
+      "id": "issue-32852",
+      "gold": [
+        "sklearn/pipeline.py",
+        "sklearn/utils/_set_output.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/pipeline.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/compose/_target.py",
+        "sklearn/impute/_base.py",
+        "sklearn/preprocessing/_polynomial.py",
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/utils/validation.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 193.28300000051968
+    },
+    {
+      "id": "issue-32866",
+      "gold": [
+        "sklearn/inspection/_plot/decision_boundary.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/datasets/_base.py",
+        "sklearn/tree/_export.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/utils/_response.py",
+        "sklearn/metrics/_plot/det_curve.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 195.59230000595562
+    },
+    {
+      "id": "issue-32870",
+      "gold": [
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_splitter.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_utils.pyx",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/tree/_preprocessing.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.25,
+        "3": 0.25,
+        "5": 0.75,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 211.6157000127714
+    },
+    {
+      "id": "issue-32872",
+      "gold": [
+        "sklearn/inspection/_plot/decision_boundary.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/utils/_response.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/tree/_export.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/metrics/_plot/roc_curve.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 226.0025999858044
+    },
+    {
+      "id": "issue-32914",
+      "gold": [
+        "sklearn/decomposition/_fastica.py"
+      ],
+      "retrieved_files": [
+        "sklearn/decomposition/_fastica.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/_isfinite.pyx",
+        "sklearn/utils/setup.py",
+        "sklearn/utils/validation.py",
+        "sklearn/decomposition/_cdnmf_fast.pyx",
+        "sklearn/metrics/cluster/_expected_mutual_info_fast.pyx",
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 177.3438999953214
+    },
+    {
+      "id": "issue-32927",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/optimize.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 180.47040002420545
+    },
+    {
+      "id": "issue-32930",
+      "gold": [
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/cluster/_supervised.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/metrics/cluster/_unsupervised.py",
+        "sklearn/feature_selection/_mutual_info.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/base.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/metrics/_base.py",
+        "sklearn/metrics/pairwise.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 176.880799990613
+    },
+    {
+      "id": "issue-32989",
+      "gold": [
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/_test_common/__init__.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/base.py",
+        "sklearn/tree/_preprocessing.py",
+        "sklearn/model_selection/_split.py"
+      ],
+      "rr": 0.14285714285714285,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 168.82069999701343
+    },
+    {
+      "id": "issue-33032",
+      "gold": [
+        "sklearn/linear_model/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/cluster/_birch.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/manifold/_locally_linear.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 169.21029999502935
+    },
+    {
+      "id": "issue-33034",
+      "gold": [
+        "sklearn/neighbors/_classification.py"
+      ],
+      "retrieved_files": [
+        "sklearn/neighbors/_classification.py",
+        "sklearn/utils/arrayfuncs.pyx",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_response.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 307.72079998860136
+    },
+    {
+      "id": "issue-33045",
+      "gold": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/multiclass.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/metrics/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.3333333333333333,
+        "3": 0.3333333333333333,
+        "5": 0.3333333333333333,
+        "10": 0.3333333333333333
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.20969999348745
+    },
+    {
+      "id": "issue-33093",
+      "gold": [
+        "sklearn/utils/_response.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/metaestimators.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_response.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "rr": 0.125,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 167.46080000302754
+    },
+    {
+      "id": "issue-33108",
+      "gold": [
+        "sklearn/inspection/_plot/decision_boundary.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/calibration.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/utils/_plotting.py",
+        "sklearn/conftest.py",
+        "sklearn/metrics/__init__.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.01640000590123
+    },
+    {
+      "id": "issue-33113",
+      "gold": [
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_utils.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_export.py",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_utils.pyx",
+        "sklearn/metrics/_classification.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/utils/_param_validation.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 179.83249999815598
+    },
+    {
+      "id": "issue-33117",
+      "gold": [
+        "sklearn/datasets/_kddcup99.py"
+      ],
+      "retrieved_files": [
+        "sklearn/_min_dependencies.py",
+        "sklearn/datasets/_twenty_newsgroups.py",
+        "sklearn/datasets/_kddcup99.py",
+        "sklearn/datasets/_lfw.py",
+        "sklearn/conftest.py",
+        "sklearn/utils/validation.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/datasets/_rcv1.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 172.67940001329407
+    },
+    {
+      "id": "issue-33146",
+      "gold": [
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_kmeans.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/cluster/_k_means_elkan.pyx",
+        "sklearn/cluster/_k_means_lloyd.pyx",
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/cluster/_bicluster.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/cluster/_mean_shift.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.08660001656972
+    },
+    {
+      "id": "issue-33154",
+      "gold": [
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/svm/_base.py",
+        "sklearn/utils/class_weight.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "rr": 0.25,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.27419998985715
+    },
+    {
+      "id": "issue-33167",
+      "gold": [
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/utils/_sorting.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/neighbors/_base.py",
+        "sklearn/neighbors/_kde.py",
+        "sklearn/feature_selection/_mutual_info.py",
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/neighbors/_unsupervised.py",
+        "sklearn/neighbors/__init__.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_optics.py",
+        "sklearn/neighbors/_quad_tree.pyx"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.15410000667907
+    },
+    {
+      "id": "issue-33194",
+      "gold": [
+        "sklearn/inspection/_plot/decision_boundary.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/utils/discovery.py",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/utils/_tags.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.4393000062555
+    },
+    {
+      "id": "issue-33214",
+      "gold": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 156.9047000084538
+    },
+    {
+      "id": "issue-33231",
+      "gold": [
+        "sklearn/datasets/_california_housing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/impute/_base.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/datasets/_openml.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/calibration.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/_config.py",
+        "sklearn/metrics/_pairwise_distances_reduction/__init__.py"
+      ],
+      "rr": 0.07142857142857142,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.16419999627396
+    },
+    {
+      "id": "issue-33242",
+      "gold": [
+        "sklearn/manifold/_spectral_embedding.py"
+      ],
+      "retrieved_files": [
+        "sklearn/manifold/_spectral_embedding.py",
+        "sklearn/manifold/_locally_linear.py",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/manifold/_mds.py",
+        "sklearn/manifold/_classical_mds.py",
+        "sklearn/decomposition/_kernel_pca.py",
+        "sklearn/manifold/__init__.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/manifold/_isomap.py",
+        "sklearn/utils/extmath.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.6652999916114
+    },
+    {
+      "id": "issue-33283",
+      "gold": [
+        "sklearn/model_selection/_validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_validation.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_param_validation.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.1376999982167
+    },
+    {
+      "id": "issue-33305",
+      "gold": [
+        "sklearn/manifold/_mds.py"
+      ],
+      "retrieved_files": [
+        "sklearn/manifold/_mds.py",
+        "sklearn/manifold/_classical_mds.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/decomposition/_lda.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/decomposition/_nmf.py",
+        "sklearn/neighbors/_nca.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/impute/_iterative.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.30860000057146
+    },
+    {
+      "id": "issue-33324",
+      "gold": [
+        "sklearn/callback/_testing/__init__.py",
+        "sklearn/callback/_testing/callbacks.py",
+        "sklearn/callback/_testing/estimators.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_callback_context.py",
+        "sklearn/random_projection.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/callback/_testing/callbacks.py",
+        "sklearn/utils/validation.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/pipeline.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/callback/_callback_support.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.2,
+        "5": 0.4,
+        "10": 0.4
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 113.39859999134205
+    },
+    {
+      "id": "issue-33342",
+      "gold": [
+        "sklearn/metrics/_plot/precision_recall_curve.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/calibration.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/regression.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.20100000384264
+    },
+    {
+      "id": "issue-33390",
+      "gold": [
+        "sklearn/preprocessing/_label.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/calibration.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/kernel_ridge.py"
+      ],
+      "rr": 0.045454545454545456,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.33990002446808
+    },
+    {
+      "id": "issue-33401",
+      "gold": [
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/optimize.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 150.22379998117685
+    },
+    {
+      "id": "issue-33472",
+      "gold": [
+        "sklearn/decomposition/_truncated_svd.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/extmath.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/decomposition/_truncated_svd.py",
+        "sklearn/cross_decomposition/_pls.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/decomposition/_nmf.py",
+        "sklearn/decomposition/_sparse_pca.py",
+        "sklearn/decomposition/_lda.py",
+        "sklearn/utils/sparsefuncs_fast.pyx"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.8894000069704
+    },
+    {
+      "id": "issue-33513",
+      "gold": [
+        "sklearn/compose/_column_transformer.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/decomposition/_lda.py",
+        "sklearn/feature_extraction/_hash.py",
+        "sklearn/preprocessing/_data.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 171.49750000680797
+    },
+    {
+      "id": "issue-33569",
+      "gold": [
+        "sklearn/utils/_indexing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_indexing.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/pipeline.py",
+        "sklearn/base.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/datasets/_arff_parser.py",
+        "sklearn/_config.py",
+        "sklearn/feature_extraction/text.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.5536000004504
+    },
+    {
+      "id": "issue-33587",
+      "gold": [
+        "sklearn/callback/_callback_context.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_callback_context.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/callback/_testing/callbacks.py",
+        "sklearn/callback/_callback_support.py",
+        "sklearn/callback/_testing/estimators.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/utils/deprecation.py",
+        "sklearn/feature_selection/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 75.4128000116907
+    },
+    {
+      "id": "issue-33598",
+      "gold": [
+        "sklearn/manifold/_mds.py"
+      ],
+      "retrieved_files": [
+        "sklearn/manifold/_mds.py",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/utils/deprecation.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/calibration.py",
+        "sklearn/pipeline.py",
+        "sklearn/neighbors/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 124.43339999299496
+    },
+    {
+      "id": "issue-33613",
+      "gold": [
+        "sklearn/utils/_repr_html/fitted_attributes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/base.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/linear_model/_sag.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/discriminant_analysis.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.76530000404455
+    },
+    {
+      "id": "issue-33614",
+      "gold": [
+        "sklearn/compose/_column_transformer.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/base.py",
+        "sklearn/multiclass.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/feature_selection/_from_model.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.379399983678
+    },
+    {
+      "id": "issue-33757",
+      "gold": [
+        "sklearn/linear_model/_bayes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/model_selection/_split.py",
+        "sklearn/cross_decomposition/_pls.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/dummy.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 163.60840000561439
+    },
+    {
+      "id": "issue-33760",
+      "gold": [
+        "sklearn/neural_network/_multilayer_perceptron.py"
+      ],
+      "retrieved_files": [
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/utils/validation.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_response.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/preprocessing/_label.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.20389998913743
+    },
+    {
+      "id": "issue-33772",
+      "gold": [
+        "sklearn/utils/_repr_html/estimator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_extraction/text.py",
+        "sklearn/utils/_repr_html/features.py",
+        "sklearn/compose/_target.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/feature_extraction/_dict_vectorizer.py",
+        "sklearn/datasets/_svmlight_format_io.py",
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/feature_selection/_rfe.py"
+      ],
+      "rr": 0.0625,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 168.8340000109747
+    },
+    {
+      "id": "issue-33775",
+      "gold": [
+        "sklearn/utils/_cython_blas.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_csr_polynomial_expansion.pyx",
+        "sklearn/preprocessing/_polynomial.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/utils/sparsefuncs_fast.pyx",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/arrayfuncs.pyx",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_partition_nodes.pyx"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.63490001135506
+    },
+    {
+      "id": "issue-33822",
+      "gold": [
+        "sklearn/utils/_array_api.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/neighbors/_nca.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/cross_decomposition/_pls.py",
+        "sklearn/calibration.py"
+      ],
+      "rr": 0.14285714285714285,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 167.82460000831634
+    },
+    {
+      "id": "issue-33829",
+      "gold": [
+        "sklearn/utils/extmath.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/pairwise.py",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/impute/_knn.py",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/metrics/_base.py",
+        "sklearn/metrics/_classification.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 305.52649998571724
+    },
+    {
+      "id": "issue-33844",
+      "gold": [
+        "sklearn/tree/_export.py"
+      ],
+      "retrieved_files": [
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/tree/_export.py",
+        "sklearn/model_selection/_plot.py",
+        "sklearn/calibration.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/metrics/_plot/confusion_matrix.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/metrics/_plot/regression.py",
+        "sklearn/metrics/_plot/roc_curve.py",
+        "sklearn/utils/_plotting.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 169.09969999687746
+    },
+    {
+      "id": "issue-33867",
+      "gold": [
+        "sklearn/datasets/_openml.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_openml.py",
+        "sklearn/datasets/_samples_generator.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/datasets/_kddcup99.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/datasets/_lfw.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/datasets/_twenty_newsgroups.py",
+        "sklearn/base.py",
+        "sklearn/utils/_estimator_html_repr.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.03500002040528
+    },
+    {
+      "id": "issue-33877",
+      "gold": [
+        "sklearn/metrics/pairwise.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/pairwise.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/metrics/_pairwise_distances_reduction/__init__.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/neighbors/_graph.py",
+        "sklearn/neighbors/_regression.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.23290000623092
+    },
+    {
+      "id": "issue-33885",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/metrics/__init__.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/calibration.py",
+        "sklearn/model_selection/_search.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.70820000581443
+    },
+    {
+      "id": "issue-33887",
+      "gold": [
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/_repr_html/estimator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_search.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/utils/_pprint.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.7662999825552
+    },
+    {
+      "id": "issue-33907",
+      "gold": [
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_typedefs.pyx",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 148.79340000334196
+    },
+    {
+      "id": "issue-33993",
+      "gold": [
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_hdbscan/_tree.pyx",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/datasets/_svmlight_format_io.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/preprocessing/_data.py"
+      ],
+      "rr": 0.02040816326530612,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.7089999935124
+    },
+    {
+      "id": "issue-34047",
+      "gold": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/inspection/_plot/decision_boundary.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/ensemble/_voting.py",
+        "sklearn/utils/_response.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/neighbors/_base.py"
+      ],
+      "rr": 0.058823529411764705,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.3251999814529
+    },
+    {
+      "id": "issue-34056",
+      "gold": [
+        "sklearn/base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_classification.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/svm/_base.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/deprecation.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "rr": 0.08333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 166.83559998637065
+    },
+    {
+      "id": "issue-34090",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/feature_selection/_from_model.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/optimize.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/decomposition/_dict_learning.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.30619999300689
+    },
+    {
+      "id": "issue-34094",
+      "gold": [
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/impute/_base.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/pipeline.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/metaestimators.py",
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.54019999643788
+    },
+    {
+      "id": "issue-34114",
+      "gold": [
+        "sklearn/linear_model/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/feature_selection/_base.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/validation.py",
+        "sklearn/svm/_classes.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.1875000204891
+    },
+    {
+      "id": "issue-34132",
+      "gold": [
+        "sklearn/utils/_array_api.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/utils/sparsefuncs_fast.pyx"
+      ],
+      "rr": 0.25,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.1562000012491
+    },
+    {
+      "id": "issue-34145",
+      "gold": [
+        "sklearn/callback/_transport.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_transport.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/__init__.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/utils/_openmp_helpers.pyx",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/_config.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 128.16030002431944
+    },
+    {
+      "id": "issue-34166",
+      "gold": [
+        "sklearn/callback/_progressbar.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_progressbar.py",
+        "sklearn/externals/_lobpcg.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/cluster/_bicluster.py",
+        "sklearn/cluster/_bisect_k_means.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/callback/__init__.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 83.62930000294
+    },
+    {
+      "id": "issue-34170",
+      "gold": [
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/conftest.py",
+        "sklearn/pipeline.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_least_angle.py"
+      ],
+      "rr": 0.2,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 162.4454999982845
+    },
+    {
+      "id": "issue-34203",
+      "gold": [
+        "sklearn/utils/_repr_html/features.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/preprocessing/_target_encoder_fast.pyx",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/pipeline.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/kernel_approximation.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.3146000171546
+    },
+    {
+      "id": "issue-34222",
+      "gold": [
+        "sklearn/ensemble/_forest.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_forest.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/utils/validation.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/ensemble/_bootstrap.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.33799999929033
+    },
+    {
+      "id": "issue-34230",
+      "gold": [
+        "sklearn/callback/_progressbar.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_progressbar.py",
+        "sklearn/utils/_user_interface.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/_unique.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/callback/__init__.py",
+        "sklearn/metrics/__init__.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/model_selection/_classification_threshold.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.2399000013247
+    },
+    {
+      "id": "issue-34260",
+      "gold": [
+        "sklearn/datasets/_openml.py"
+      ],
+      "retrieved_files": [
+        "sklearn/datasets/_openml.py",
+        "sklearn/datasets/_base.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/impute/_base.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/utils/murmurhash.pyx",
+        "sklearn/impute/_iterative.py",
+        "sklearn/pipeline.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 100.503599998774
+    },
+    {
+      "id": "issue-34304",
+      "gold": [
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/utils/stats.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_hist_gradient_boosting/histogram.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/ensemble/_hist_gradient_boosting/_binning.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/grower.py",
+        "sklearn/ensemble/_hist_gradient_boosting/splitting.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/_predictor.pyx",
+        "sklearn/ensemble/_gradient_boosting.pyx",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/_unique.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.34319998370484
+    },
+    {
+      "id": "issue-34307",
+      "gold": [
+        "sklearn/utils/_array_api.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_array_api.py",
+        "sklearn/decomposition/_pca.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/metaestimators.py",
+        "sklearn/decomposition/_incremental_pca.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/tree/_export.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 168.90109999803826
+    },
+    {
+      "id": "issue-34312",
+      "gold": [
+        "sklearn/_loss/link.py",
+        "sklearn/calibration.py"
+      ],
+      "retrieved_files": [
+        "sklearn/calibration.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/_loss/loss.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/svm/_base.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.5,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.75899999588728
+    },
+    {
+      "id": "issue-34315",
+      "gold": [
+        "sklearn/metrics/pairwise.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/pairwise.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/impute/_knn.py",
+        "sklearn/metrics/cluster/_unsupervised.py",
+        "sklearn/neighbors/_graph.py",
+        "sklearn/neighbors/_unsupervised.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.2172000107821
+    },
+    {
+      "id": "issue-34338",
+      "gold": [
+        "sklearn/neighbors/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/utils/_sorting.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/neighbors/_kde.py",
+        "sklearn/cluster/_hdbscan/hdbscan.py",
+        "sklearn/neighbors/__init__.py",
+        "sklearn/neighbors/_graph.py",
+        "sklearn/neighbors/_unsupervised.py",
+        "sklearn/neighbors/_regression.py"
+      ],
+      "rr": 0.25,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.88410002482124
+    },
+    {
+      "id": "issue-34354",
+      "gold": [
+        "sklearn/ensemble/_weight_boosting.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/ensemble/_voting.py",
+        "sklearn/experimental/enable_hist_gradient_boosting.py",
+        "sklearn/base.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/discovery.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.70439998758957
+    },
+    {
+      "id": "issue-34356",
+      "gold": [
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/manifold/_utils.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_extraction/_hash.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/exceptions.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/tree/_classes.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.66639998927712
+    },
+    {
+      "id": "issue-34385",
+      "gold": [
+        "sklearn/utils/_encode.py",
+        "sklearn/utils/_missing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/cluster/_k_means_common.pyx",
+        "sklearn/manifold/_utils.pyx",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/metrics/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/_unique.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 167.86250000586733
+    },
+    {
+      "id": "issue-34401",
+      "gold": [
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/base.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/decomposition/_sparse_pca.py",
+        "sklearn/utils/validation.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/linear_model/_least_angle.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.55150000588037
+    },
+    {
+      "id": "issue-34414",
+      "gold": [
+        "sklearn/_min_dependencies.py"
+      ],
+      "retrieved_files": [
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/utils/_estimator_html_repr.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/preprocessing/_label.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 149.47780000511557
+    },
+    {
+      "id": "issue-34454",
+      "gold": [
+        "sklearn/linear_model/_omp.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_omp.py",
+        "sklearn/decomposition/_incremental_pca.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_least_angle.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.86869999789633
+    },
+    {
+      "id": "issue-34483",
+      "gold": [
+        "sklearn/decomposition/_base.py",
+        "sklearn/utils/_test_common/instance_generator.py"
+      ],
+      "retrieved_files": [
+        "sklearn/decomposition/_pca.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/metaestimators.py",
+        "sklearn/decomposition/_sparse_pca.py",
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/decomposition/_incremental_pca.py",
+        "sklearn/manifold/_t_sne.py"
+      ],
+      "rr": 0.09090909090909091,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 170.52280000643805
+    },
+    {
+      "id": "issue-34500",
+      "gold": [
+        "sklearn/feature_selection/_base.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/validation.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_set_output.py",
+        "sklearn/neighbors/_nca.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/utils/estimator_checks.py"
+      ],
+      "rr": 0.058823529411764705,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 164.84230000060052
+    },
+    {
+      "id": "issue-34504",
+      "gold": [
+        "sklearn/model_selection/_split.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/utils/_encode.py",
+        "sklearn/utils/_missing.py",
+        "sklearn/model_selection/_split.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/preprocessing/_target_encoder.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/utils/_response.py"
+      ],
+      "rr": 0.2,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.0963000031188
+    },
+    {
+      "id": "issue-34505",
+      "gold": [
+        "sklearn/utils/_mask.py"
+      ],
+      "retrieved_files": [
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_response.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/multiclass.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/metrics/_ranking.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.4479999851901
+    },
+    {
+      "id": "issue-34511",
+      "gold": [
+        "sklearn/ensemble/_gb.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_base.py",
+        "sklearn/experimental/enable_hist_gradient_boosting.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/utils/_test_common/__init__.py"
+      ],
+      "rr": 0.05555555555555555,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 169.86670001642779
+    },
+    {
+      "id": "issue-34521",
+      "gold": [
+        "sklearn/utils/_testing.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/_mask.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/_response.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/calibration.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 171.41529999207705
+    },
+    {
+      "id": "issue-34537",
+      "gold": [
+        "sklearn/_min_dependencies.py"
+      ],
+      "retrieved_files": [
+        "sklearn/_min_dependencies.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/datasets/_svmlight_format_io.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/utils/discovery.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/utils/_mask.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 311.72379999770783
+    },
+    {
+      "id": "issue-34578",
+      "gold": [
+        "sklearn/tree/_classes.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_classes.py",
+        "sklearn/tree/_utils.pyx",
+        "sklearn/model_selection/_split.py",
+        "sklearn/impute/_base.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/conftest.py",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_export.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.98219999670982
+    },
+    {
+      "id": "issue-34626",
+      "gold": [
+        "sklearn/cluster/_hierarchical_fast.pyx"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_hierarchical_fast.pyx",
+        "sklearn/cluster/_hdbscan/_linkage.pyx",
+        "sklearn/cluster/_agglomerative.py",
+        "sklearn/tree/_criterion.pyx",
+        "sklearn/tree/_partitioner.pyx",
+        "sklearn/tree/_utils.pyx",
+        "sklearn/metrics/cluster/_expected_mutual_info_fast.pyx",
+        "sklearn/metrics/cluster/_supervised.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/cluster/_optics.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.13879999890924
+    },
+    {
+      "id": "issue-34647",
+      "gold": [
+        "sklearn/cluster/_optics.py"
+      ],
+      "retrieved_files": [
+        "sklearn/cluster/_optics.py",
+        "sklearn/cluster/_spectral.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/utils/extmath.py",
+        "sklearn/neighbors/_classification.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/cluster/_mean_shift.py",
+        "sklearn/neighbors/_graph.py",
+        "sklearn/cluster/_affinity_propagation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.88269999576733
+    },
+    {
+      "id": "issue-34734",
+      "gold": [
+        "sklearn/callback/_progressbar.py",
+        "sklearn/callback/_scoring_monitor.py",
+        "sklearn/callback/_testing/callbacks.py",
+        "sklearn/callback/_transport.py"
+      ],
+      "retrieved_files": [
+        "sklearn/callback/_transport.py",
+        "sklearn/tree/_tree.pyx",
+        "sklearn/callback/_scoring_monitor.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/callback/_callback_context.py",
+        "sklearn/__init__.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/metrics/pairwise.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 0.25,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 165.9794999868609
+    },
+    {
+      "id": "issue-34744",
+      "gold": [
+        "sklearn/callback/_callback_support.py",
+        "sklearn/callback/_progressbar.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/inspection/_plot/partial_dependence.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/callback/_progressbar.py",
+        "sklearn/utils/_response.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/experimental/enable_iterative_imputer.py",
+        "sklearn/impute/__init__.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 165.91219999827445
+    },
+    {
+      "id": "issue-34807",
+      "gold": [
+        "sklearn/linear_model/_ridge.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ridge.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/discriminant_analysis.py",
+        "sklearn/kernel_ridge.py",
+        "sklearn/utils/validation.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/linear_model/_cd_fast.pyx",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/svm/_classes.py",
+        "sklearn/linear_model/_glm/glm.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 123.14450001576915
+    },
+    {
+      "id": "issue-34816",
+      "gold": [
+        "sklearn/callback/_scoring_monitor.py"
+      ],
+      "retrieved_files": [
+        "sklearn/tree/_tree.pyx",
+        "sklearn/base.py",
+        "sklearn/exceptions.py",
+        "sklearn/callback/_transport.py",
+        "sklearn/metrics/_scorer.py",
+        "sklearn/callback/_scoring_monitor.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/parallel.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/callback/_progressbar.py"
+      ],
+      "rr": 0.16666666666666666,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 169.7287000133656
+    },
+    {
+      "id": "issue-34822",
+      "gold": [
+        "sklearn/preprocessing/_encoders.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/tree/_preprocessing.py",
+        "sklearn/ensemble/_hist_gradient_boosting/_binning.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/preprocessing/__init__.py",
+        "sklearn/preprocessing/_target_encoder.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.474500001641
+    },
+    {
+      "id": "issue-34883",
+      "gold": [
+        "sklearn/utils/class_weight.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_label.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/multioutput.py",
+        "sklearn/utils/validation.py",
+        "sklearn/neighbors/_classification.py",
+        "sklearn/naive_bayes.py",
+        "sklearn/svm/_classes.py"
+      ],
+      "rr": 0.0,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 168.37780000059865
+    },
+    {
+      "id": "issue-34900",
+      "gold": [
+        "sklearn/preprocessing/_data.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_validation.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/feature_extraction/_hash.py",
+        "sklearn/feature_extraction/text.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/neighbors/_ball_tree.pyx",
+        "sklearn/neighbors/_base.py",
+        "sklearn/utils/_testing.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/utils/_encode.py"
+      ],
+      "rr": 0.045454545454545456,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 164.83020002488047
+    },
+    {
+      "id": "issue-34992",
+      "gold": [
+        "sklearn/linear_model/_ransac.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_ransac.py",
+        "sklearn/ensemble/_bagging.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/ensemble/_iforest.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/conftest.py",
+        "sklearn/gaussian_process/_gpr.py",
+        "sklearn/utils/_test_common/instance_generator.py",
+        "sklearn/metrics/cluster/_supervised.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.84439998748712
+    },
+    {
+      "id": "issue-35032",
+      "gold": [
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py"
+      ],
+      "retrieved_files": [
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/exceptions.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/ensemble/_gb.py",
+        "sklearn/utils/validation.py",
+        "sklearn/pipeline.py",
+        "sklearn/semi_supervised/_self_training.py",
+        "sklearn/manifold/_t_sne.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.4359999888111
+    },
+    {
+      "id": "issue-35033",
+      "gold": [
+        "sklearn/feature_selection/_rfe.py"
+      ],
+      "retrieved_files": [
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/model_selection/_split.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/model_selection/_plot.py",
+        "sklearn/feature_selection/_sequential.py",
+        "sklearn/model_selection/_validation.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.85320000397041
+    },
+    {
+      "id": "issue-35038",
+      "gold": [
+        "sklearn/model_selection/__init__.py"
+      ],
+      "retrieved_files": [
+        "sklearn/impute/__init__.py",
+        "sklearn/model_selection/__init__.py",
+        "sklearn/experimental/enable_halving_search_cv.py",
+        "sklearn/metrics/_regression.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_search_successive_halving.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/model_selection/_classification_threshold.py"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 163.95409998949617
+    },
+    {
+      "id": "issue-35115",
+      "gold": [
+        "sklearn/neural_network/_multilayer_perceptron.py"
+      ],
+      "retrieved_files": [
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/linear_model/_stochastic_gradient.py",
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/pipeline.py",
+        "sklearn/calibration.py",
+        "sklearn/linear_model/_glm/glm.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.7816999834031
+    },
+    {
+      "id": "issue-35139",
+      "gold": [
+        "sklearn/preprocessing/_target_encoder.py"
+      ],
+      "retrieved_files": [
+        "sklearn/model_selection/_split.py",
+        "sklearn/preprocessing/_target_encoder.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_metadata_requests.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/compose/_target.py",
+        "sklearn/preprocessing/__init__.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/preprocessing/_target_encoder_fast.pyx"
+      ],
+      "rr": 0.5,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.04549998394214
+    },
+    {
+      "id": "issue-272",
+      "gold": [
+        "sklearn/cluster/_kmeans.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/parallel.py",
+        "sklearn/__init__.py",
+        "sklearn/cluster/_kmeans.py",
+        "sklearn/utils/fixes.py",
+        "sklearn/metrics/pairwise.py",
+        "sklearn/utils/_openmp_helpers.pyx",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/ensemble/_hist_gradient_boosting/grower.py",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/cluster/_bisect_k_means.py"
+      ],
+      "rr": 0.3333333333333333,
+      "recall": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.21769999619573
+    },
+    {
+      "id": "issue-35164",
+      "gold": [
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py"
+      ],
+      "retrieved_files": [
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py",
+        "sklearn/utils/validation.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/impute/__init__.py",
+        "sklearn/model_selection/__init__.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 164.95509998640046
+    },
+    {
+      "id": "issue-35252",
+      "gold": [
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_bayes.py",
+        "sklearn/linear_model/_coordinate_descent.py",
+        "sklearn/model_selection/_search.py",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/preprocessing/_discretization.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/manifold/_t_sne.py",
+        "sklearn/_min_dependencies.py",
+        "sklearn/base.py",
+        "sklearn/utils/_tags.py"
+      ],
+      "rr": 0.058823529411764705,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 164.160999993328
+    },
+    {
+      "id": "issue-35300",
+      "gold": [
+        "sklearn/preprocessing/_discretization.py"
+      ],
+      "retrieved_files": [
+        "sklearn/preprocessing/_data.py",
+        "sklearn/tree/_splitter.pyx",
+        "sklearn/impute/_base.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/impute/_knn.py",
+        "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+        "sklearn/utils/stats.py",
+        "sklearn/feature_selection/_univariate_selection.py",
+        "sklearn/preprocessing/_label.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "rr": 0.058823529411764705,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "ms": 165.26179999345914
+    },
+    {
+      "id": "issue-35341",
+      "gold": [
+        "sklearn/frozen/_frozen.py"
+      ],
+      "retrieved_files": [
+        "sklearn/frozen/_frozen.py",
+        "sklearn/base.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/_tags.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/model_selection/_classification_threshold.py",
+        "sklearn/utils/_repr_html/estimator.py",
+        "sklearn/utils/_response.py",
+        "sklearn/linear_model/_coordinate_descent.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 166.05759999947622
+    },
+    {
+      "id": "issue-35347",
+      "gold": [
+        "sklearn/multioutput.py",
+        "sklearn/neural_network/_rbm.py"
+      ],
+      "retrieved_files": [
+        "sklearn/neural_network/_multilayer_perceptron.py",
+        "sklearn/pipeline.py",
+        "sklearn/model_selection/_validation.py",
+        "sklearn/ensemble/_base.py",
+        "sklearn/ensemble/_stacking.py",
+        "sklearn/decomposition/_dict_learning.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/utils/metaestimators.py",
+        "sklearn/multioutput.py",
+        "sklearn/linear_model/_base.py"
+      ],
+      "rr": 0.1111111111111111,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 0.5
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 169.30039998260327
+    },
+    {
+      "id": "issue-35384",
+      "gold": [
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/utils/validation.py",
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/preprocessing/_function_transformer.py",
+        "sklearn/decomposition/_nmf.py",
+        "sklearn/ensemble/_weight_boosting.py",
+        "sklearn/kernel_approximation.py",
+        "sklearn/linear_model/_base.py",
+        "sklearn/neighbors/_base.py",
+        "sklearn/neighbors/_kde.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 170.6551999959629
+    },
+    {
+      "id": "issue-35440",
+      "gold": [
+        "sklearn/utils/validation.py"
+      ],
+      "retrieved_files": [
+        "sklearn/compose/_column_transformer.py",
+        "sklearn/pipeline.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/impute/_iterative.py",
+        "sklearn/inspection/_partial_dependence.py",
+        "sklearn/preprocessing/_encoders.py",
+        "sklearn/utils/__init__.py",
+        "sklearn/base.py",
+        "sklearn/feature_selection/_rfe.py",
+        "sklearn/utils/validation.py"
+      ],
+      "rr": 0.1,
+      "recall": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "10": 1.0
+      },
+      "ms": 166.71119999955408
+    },
+    {
+      "id": "issue-35483",
+      "gold": [
+        "sklearn/linear_model/_glm/_newton_solver.py"
+      ],
+      "retrieved_files": [
+        "sklearn/linear_model/_glm/_newton_solver.py",
+        "sklearn/linear_model/_glm/glm.py",
+        "sklearn/linear_model/_linear_loss.py",
+        "sklearn/linear_model/_logistic.py",
+        "sklearn/utils/_array_api.py",
+        "sklearn/utils/estimator_checks.py",
+        "sklearn/metrics/_plot/precision_recall_curve.py",
+        "sklearn/utils/_response.py",
+        "sklearn/preprocessing/_data.py",
+        "sklearn/linear_model/_glm/__init__.py"
+      ],
+      "rr": 1.0,
+      "recall": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "hit": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "ms": 167.8099000127986
+    }
+  ]
+}
